@@ -1,5 +1,13 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Carnet de Reprise</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-title" content="Carnet">
 <meta name="theme-color" content="#10151f">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -233,7 +241,8 @@ select.inp{appearance:auto}
   @keyframes up{from{transform:translateY(24px);opacity:.6}to{transform:none;opacity:1}}
 }
 </style>
-
+</head>
+<body>
 <header class="top">
   <div class="brand">Carnet de <b>Reprise</b></div>
   <button class="pill" id="phasePill" data-a="tab" data-t="program">Phase 0</button>
@@ -816,3 +825,5 @@ setInterval(()=>{tickWo();paintRT();holdTick();ivTick()},200);
 render();
 if(S.draft&&S.tab==="today"){/* keep draft visible via resume card */}
 </script>
+</body>
+</html>
